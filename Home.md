@@ -1,6 +1,6 @@
 # Modelagem framework
 ## Diagrama
-![diagrama de classes](https://github.com/danielsmithm/Home-Control/blob/diagrama_classes/Modelo%201.png)
+![diagrama de classes](https://github.com/rodrigondec/Home-Control/blob/master/Class%20Diagram.png)
 ### Explicação
 - Um imóvel é uma ```propriedade``` que possui um ```component```
 - ```component``` pode ser um ```leaf``` ou ```módulo```, ```módulo``` pode ter outros ```módulos``` dentro dele
